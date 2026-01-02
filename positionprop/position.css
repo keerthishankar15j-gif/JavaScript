@@ -1,0 +1,44 @@
+.main-container1{
+    height: 200px;
+    width: 200px;
+    border: 1px solid blue;
+   
+}
+.box{
+    height: 40px;
+    width: 50px;
+    border: 1px solid red;
+   position: static;
+}
+.main-container2{
+    height: 200px;
+    width: 200px;
+    border: 1px solid blue;
+    position: relative;
+   
+}
+.box1{
+    background-color: blue;
+}
+.box2{
+    background-color:rebeccapurple;
+}
+.box3{
+    background-color: yellow;
+}
+.box4{
+    background-color: violet;
+}
+.box3{
+    height: 34px;
+    width: 51px;
+    right: 50px;
+    top: 50px;
+    position: absolute;
+}
+.container {
+    background-color: black;
+    height: 50px;
+    width: auto;
+    
+}

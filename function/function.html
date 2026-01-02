@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//    // conditionl statement
+//     console.log("conditionl statement")
+//     // 1. odd or even
+//     console.log("1. odd or even")
+//      var value1 = Number(prompt("enter the value1"));
+//      function number1(x){
+//      if (value1 % 2 == 0) {
+//        console.log("value1 is even");
+//      }
+//      else {
+//        console.log("value1 is odd");
+//      }
+//  }
+//      number1(value1)
+//      //2. positive,negative or zero
+//      console.log("2. positive,negative or zero")
+//      var value2 = Number(prompt("enter the value2"));
+//      function number2(x){
+//      if (value2 >= 0) {
+//        console.log("value2 is postive");
+//      }
+//     }
+//     // //for loop
+//     console.log("for loop")
+//     //1.numbers from 1 to 10 using a for loop
+//      console.log("1.numbers from 1 to 10 using a for loop")
+//      function number4(){
+//      for(i=1 ; i<=10 ; i++){
+//             console.log(i)
+//      }
+//     }
+//     number4()
+//      //2.even numbers from 1 to 20 using a for loop.
+//       console.log("2.even numbers from 1 to 20 using a for loop.")
+//       function number5(){
+//         for(a=1 ; a<=10 ; a++){
+//            if(a % 2 ==0 ){
+//              console.log(a)
+//            }
+//       }
+//     }
+//     number5()
+//     //3.odd numbers from 1 to 20 using a for loop.
+//      console.log("3.odd numbers from 1 to 20 using a for loop.")
+//      function number6(){
+//        for(j=1 ; j<=10 ; j++){
+//           if(j % 3 ==0 ){
+//             console.log(j)
+//           }
+//      }
+//     }
+//      number6()
+//     //array
+//     console.log("array")
+//     //1. Print all elements of an array using a loop.
+//         console.log("1.print all element of an array in loop")
+//         var arr = [10, 12, 50, 45]
+//         function number7(x){
+//         for (i = 0; i <= arr.length; i++) {
+//             console.log(arr[i])
+//         }
+//     }
+//      number7(arr)
+//        // 2. Print only even numbers from an array.
+//         console.log("2.print only even element from an array")
+//         var arr1 = [10, 20, 13, 17]
+//         function number8(x){
+//         for (j = 0; j <= arr1.length; j++) {
+//             if (arr1[j] % 2 == 0) {
+//                 console.log(arr1[j])
+//             }
+//         }
+//     }
+//      number8(arr1)
+//         //3. Print only odd numbers from an array.
+//         console.log("3.Print only odd numbers from an array.")
+//         var arr2 = [10, 20, 13, 17]
+//         function number9(x){
+//         for (k = 0; k <= arr2.length; k++) {
+//             if (arr2[k] % 2 !== 0) {
+//                 console.log(arr2[k])
+//             }
+//         }
+//     }
+//      number9(arr2)
+
+     //function expression without functionname
+      var variablename = function(price){
+        console.log(price)
+      }
+      variablename(2000)
+      //function expression with name
+       var variablename = function amount(price){
+        console.log(price)
+      }
+      variablename(2000)
+      //return
+      function r1 (k1,k2){
+        console.log("value return")
+        var value1 = k1+k2
+        return value1
+        console.log("value will not return")
+      }
+      var result = r1(10,20)
+      console.log(result)
+
+      //spread operator
+       var value1 =[1,2,3]
+       var value2 =[4,5]
+       const myarray =[...value1,...value2]
+       console.log(myarray)
+
+       //obj
+       var myobj1 ={
+            studentname : "aaa",
+            studentId   : 123
+       };
+       var myobj2 ={
+            name : "bbb",
+            Id  : 124
+       };
+       const myobj ={...myobj1,...myobj2}
+       console.log(myobj)
+
+       //rest parameters
+       function sub(...numbers){
+        console.log(numbers)
+       }
+       sub(10,20,30,40)
+
+       //default
+       var k1=80 , k2=100
+       function add(a,b,c=10){
+        result= a+b+c
+        console.log(result)
+       }
+       add(10,20,30)
+       add(k1,k2)
+    </script>
+</body>
+</html>

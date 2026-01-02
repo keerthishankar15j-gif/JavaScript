@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //timing function
+         console.log(" before settimeout is working")
+       var fun1= setTimeout (()=> {
+            console.log("settimeout is working")
+        },1000)
+         console.log(" after settimeout is working")
+         var fun2= setInterval(() => {
+             console.log("setinterval out is working")
+        },1000)
+          clearTimeout (fun1)
+    </script>
+</body>
+</html>

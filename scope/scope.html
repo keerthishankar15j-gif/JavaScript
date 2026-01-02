@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    
+</body>
+</html>
+    <script>
+        //global scope
+        var name = "keerthi"
+        function func(){
+            console.log(name,"variable can also access outside of func")
+        }
+        func()
+        //local scope
+        function func1(){
+            var school = "vhss"
+            console.log(school,"variable can only access outside of func")
+        }
+        func1()
+        //block scope
+        function func2(){
+            const  regno = 23568
+            console.log(regno,"variable can only access inside of{} by declaring the const and let variable")
+        }
+        func2()
+      
+    </script>
+</body>
+</html>

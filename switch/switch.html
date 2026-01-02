@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="switch.js"></script>
+</head>
+<body>
+    <script>
+        //1.odd or even
+        var value1= Number(prompt("enter the value1"))
+        switch(true){
+            case(value1 %2 == 0):
+              console.log("the value1 is even")
+              break;
+            case(value1 %2 !== 0):
+               console.log("the value1 is odd")
+               break;
+        }
+        //2 number between 10 and 20
+         var value2= Number(prompt("enter the value2"))
+        switch(true){
+            case(value2 >=10 && value2<=20):
+              console.log("the value2 is between 10 and 20")
+              break;
+            case(value2 >=20):
+               console.log("the value2 is not between 10 and 20")
+               break;
+        }
+        //3 number is multiple of 7
+           
+           var value3= Number(prompt("enter the value3"))
+         switch(true){
+             case(value3 %7 == 0):
+               console.log(" number is multiple of 7")
+               break;
+             case(value3 %7 !== 0):
+                console.log(" number is not multiple of 7")
+                break;
+         }
+        //4 divisible of 4 and not by 6
+        var value4= Number(prompt("enter the value4"))
+          switch(true){
+              case(value4 %4 == 0 && value4 % 6 !== 0):
+                console.log("divisible of 4 and not by 6 ")
+                break;
+            
+              case(false):
+                 console.log("not divisible of 4 and not by 6")
+                 break;
+          }
+          //5 divisible by 2 or3
+        var value5= Number(prompt("enter the value5"))
+          switch(true){
+              case(value5 %2 == 0 || value5 % 3 == 0):
+                console.log("divisible by 2 or3 ")
+                break;
+            
+              case(false):
+                 console.log("not divisible by 2 or3")
+                 break;
+          }
+        
+    </script>
+</body>
+</html>

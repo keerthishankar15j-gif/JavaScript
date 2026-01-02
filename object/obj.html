@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="obj.js"></script>
+</head>
+<body>
+   <script>
+        const studentDetails = [
+            {
+                studentName : "aaa",
+                regno       : 101,
+                score       :[50,100,65,94,88]
+                
+            },
+             {
+                studentName : "bbb",
+                regno       : 102,
+                score       :[69,90,75,84,88]
+                
+            },
+            {
+                studentName : "ccc",
+                regno       : 103,
+                score       :[80,100,95,94,98]
+                
+            },
+             {
+                studentName : "ddd",
+                regno       : 104,
+                score       :[40,60,45,54,68]
+                
+            },
+            {
+                studentName : "eee",
+                regno       : 105,
+                score       :[60,60,75,74,88]
+                
+            }
+        ]
+        for(a=0;a<studentDetails.length;a++){
+             var mark =0
+            for(b=0;b<studentDetails[a].score.length ;b++){
+               mark=mark+studentDetails[a].score[b]
+            } 
+         var grade = 0
+         if(mark >= 450){
+            grade ="A"
+         }else if(mark >= 400){
+            grade ="A+"
+         }else if(mark >= 350){
+            grade ="B"
+         }else if(mark >= 300){
+            grade ="B+"
+         }else if(mark >= 250){
+            grade ="C"
+         }
+          studentDetails[a].total = mark
+          studentDetails[a].grade = grade
+          var ispass = true
+          var isfail = false
+          if(mark >= 300){
+            studentDetails[a].ispass = true 
+          }
+          else{
+            studentDetails[a].ispass = false 
+          }
+        }
+           console.log(studentDetails)
+         
+        console.log()
+   </script>
+    
+</body>
+</html>
